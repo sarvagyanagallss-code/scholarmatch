@@ -1,0 +1,134 @@
+[
+  {
+    "id": "F01",
+    "name": "Dr. Ananya Sen",
+    "department": "Computer Science",
+    "lab": "Applied NLP & Information Retrieval Lab",
+    "accepting_students": true,
+    "research_areas": ["Natural Language Processing", "Information Retrieval", "Large Language Models"],
+    "keywords": ["transformers", "rag", "semantic search", "question answering", "summarization", "embeddings"],
+    "bio": "Focuses on efficient retrieval-augmented generation, multilingual language models, and domain-specific semantic search engines for academic and enterprise corpora.",
+    "recent_topics": "Hallucination mitigation in RAG pipelines and low-resource Indian language fine-tuning."
+  },
+  {
+    "id": "F02",
+    "name": "Dr. Rohan Kulkarni",
+    "department": "AI & Data Science",
+    "lab": "Reinforcement Learning & Decision Systems Group",
+    "accepting_students": true,
+    "research_areas": ["Reinforcement Learning", "Algorithmic Trading", "Sequential Decision Making"],
+    "keywords": ["mdp", "portfolio optimization", "bandits", "quantitative finance", "deep rl", "risk control"],
+    "bio": "Works on safe reinforcement learning and multi-armed bandits applied to dynamic pricing, portfolio allocation, and high-frequency execution.",
+    "recent_topics": "Risk-sensitive RL for multi-asset portfolio rebalancing under transaction costs."
+  },
+  {
+    "id": "F03",
+    "name": "Dr. Meera Chatterjee",
+    "department": "Finance & Economics",
+    "lab": "Quantitative Finance & Market Microstructure Lab",
+    "accepting_students": true,
+    "research_areas": ["Quantitative Finance", "Asset Pricing", "Financial Econometrics"],
+    "keywords": ["derivatives", "volatility modeling", "factor investing", "time series", "risk management", "alpha"],
+    "bio": "Researches empirical asset pricing, volatility forecasting using machine learning, and liquidity dynamics in emerging equity markets.",
+    "recent_topics": "Combining limit-order-book features with gradient boosting for short-horizon return prediction."
+  },
+  {
+    "id": "F04",
+    "name": "Dr. Vikramaditya Nair",
+    "department": "Computer Science",
+    "lab": "Visual Computing & Medical AI Lab",
+    "accepting_students": true,
+    "research_areas": ["Computer Vision", "Medical Imaging", "Self-Supervised Learning"],
+    "keywords": ["cnn", "vision transformers", "segmentation", "healthcare ai", "radiology", "multimodal"],
+    "bio": "Develops label-efficient deep learning models for diagnostic radiology, pathology image segmentation, and multimodal clinical decision support.",
+    "recent_topics": "Contrastive pretraining for cross-hospital X-ray and MRI generalization."
+  },
+  {
+    "id": "F05",
+    "name": "Dr. Siddharth Verma",
+    "department": "Industrial & Management",
+    "lab": "Product Analytics & Experimentation Group",
+    "accepting_students": true,
+    "research_areas": ["Product Analytics", "Causal Inference", "A/B Testing"],
+    "keywords": ["experimentation", "uplift modeling", "churn prediction", "pricing strategy", "user retention", "product management"],
+    "bio": "Studies online controlled experiments, causal inference in marketplace platforms, and data-driven product growth strategies.",
+    "recent_topics": "Variance reduction in A/B tests and heterogeneous treatment effects for subscription retention."
+  },
+  {
+    "id": "F06",
+    "name": "Dr. Priya Deshmukh",
+    "department": "AI & Data Science",
+    "lab": "Graph Machine Learning & Network Science Lab",
+    "accepting_students": false,
+    "research_areas": ["Graph Neural Networks", "Recommender Systems", "Fraud Detection"],
+    "keywords": ["gnn", "knowledge graphs", "anomaly detection", "financial fraud", "recommendations", "link prediction"],
+    "bio": "Builds scalable graph neural networks for anti-money laundering, e-commerce recommendation engines, and heterogeneous knowledge graphs.",
+    "recent_topics": "Temporal graph networks for real-time payment fraud detection."
+  },
+  {
+    "id": "F07",
+    "name": "Dr. Arindam Bose",
+    "department": "Mathematics & Statistics",
+    "lab": "Statistical Learning & Bayesian Inference Group",
+    "accepting_students": true,
+    "research_areas": ["Statistical Machine Learning", "Bayesian Inference", "Time Series Forecasting"],
+    "keywords": ["probability", "bayesian", "uncertainty quantification", "conformal prediction", "forecasting", "econometrics"],
+    "bio": "Focuses on principled uncertainty quantification, conformal prediction intervals, and Bayesian hierarchical models for high-stakes forecasting.",
+    "recent_topics": "Distribution-free prediction intervals for non-stationary financial and demand time series."
+  },
+  {
+    "id": "F08",
+    "name": "Dr. Kavita Iyer",
+    "department": "Finance & Economics",
+    "lab": "FinTech & Credit Risk Analytics Lab",
+    "accepting_students": true,
+    "research_areas": ["Credit Risk Modeling", "FinTech", "Behavioral Economics"],
+    "keywords": ["credit scoring", "default prediction", "alternative data", "explainable ai", "shap", "lending"],
+    "bio": "Explores interpretable machine learning for consumer credit underwriting, MSME lending risk, and regulatory stress testing.",
+    "recent_topics": "Fairness-aware credit scoring using SHAP explanations and cash-flow features."
+  },
+  {
+    "id": "F09",
+    "name": "Dr. Nikhil Joshi",
+    "department": "Computer Science",
+    "lab": "Data Systems & MLOps Lab",
+    "accepting_students": true,
+    "research_areas": ["Data Engineering", "MLOps", "Distributed Systems"],
+    "keywords": ["streaming", "vector databases", "feature stores", "model serving", "pipelines", "latency"],
+    "bio": "Designs low-latency feature stores, streaming ETL pipelines, and cost-efficient inference architectures for production machine learning systems.",
+    "recent_topics": "Approximate nearest neighbor indexing and hybrid vector-SQL query optimization."
+  },
+  {
+    "id": "F10",
+    "name": "Dr. Tanvi Malhotra",
+    "department": "Industrial & Management",
+    "lab": "Supply Chain Optimization & Operations Research Lab",
+    "accepting_students": false,
+    "research_areas": ["Operations Research", "Supply Chain Analytics", "Demand Forecasting"],
+    "keywords": ["linear programming", "inventory optimization", "logistics", "routing", "forecasting", "simulation"],
+    "bio": "Combines mixed-integer optimization with deep demand forecasting to solve last-mile routing and multi-echelon inventory planning.",
+    "recent_topics": "Stochastic optimization for quick-commerce dark-store inventory allocation."
+  },
+  {
+    "id": "F11",
+    "name": "Dr. Devraj Mukherjee",
+    "department": "AI & Data Science",
+    "lab": "Trustworthy & Explainable AI Group",
+    "accepting_students": true,
+    "research_areas": ["Explainable AI", "AI Safety", "Algorithmic Fairness"],
+    "keywords": ["interpretability", "bias mitigation", "llm evaluation", "robustness", "red teaming", "governance"],
+    "bio": "Investigates evaluation benchmarks, robustness against adversarial prompts, and post-hoc interpretability for deployed AI products.",
+    "recent_topics": "Automated evaluation rubrics and bias auditing for domain-tuned language models."
+  },
+  {
+    "id": "F12",
+    "name": "Dr. Shalini Rao",
+    "department": "Industrial & Management",
+    "lab": "Human-AI Interaction & Product Design Lab",
+    "accepting_students": true,
+    "research_areas": ["Human-Computer Interaction", "AI Product Design", "User Research"],
+    "keywords": ["ux research", "copilots", "usability", "product strategy", "behavioral design", "decision support"],
+    "bio": "Studies how users build trust with AI copilots, designing intuitive human-in-the-loop workflows for analytics and enterprise software.",
+    "recent_topics": "Measuring over-reliance and calibration in AI-assisted financial and clinical tools."
+  }
+]
